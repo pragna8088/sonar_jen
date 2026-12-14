@@ -13,4 +13,19 @@ public class Calculator {
         System.out.println("Addition (5 + 3): " + calc.add(5, 3));
         System.out.println("Subtraction (5 - 3): " + calc.subtract(5, 3));
     }
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if(number < 0){
+            return false;
+        }
+        else if(number > 0){
+            return true;
+        }
+        else {
+        	return false;
+        }
+        
+    }
+
 }
